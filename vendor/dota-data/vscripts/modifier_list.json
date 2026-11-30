@@ -2427,6 +2427,7 @@
     "modifier_invoker_exort_instance",
     "modifier_invoker_exort_intrinsic",
     "modifier_invoker_ghost_walk_enemy",
+    "modifier_invoker_ghost_walk_ice_wall_debuff",
     "modifier_invoker_ghost_walk_self",
     "modifier_invoker_ice_wall_ally_buff",
     "modifier_invoker_ice_wall_ally_buff_aura",
