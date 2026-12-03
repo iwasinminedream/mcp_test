@@ -89,6 +89,16 @@
     "panelEvent": true,
     "args": []
   },
+  "DOTAHideDarkCarnivalAugmentTooltip": {
+    "description": "Hide the Dark Carnival augment tooltip.",
+    "panelEvent": true,
+    "args": []
+  },
+  "DOTAHideDarkCarnivalSouvenirTooltip": {
+    "description": "Hide the Dark Carnival souvenir tooltip.",
+    "panelEvent": true,
+    "args": []
+  },
   "DOTAHideDroppedItemTooltip": {
     "description": "Hide the dropped item tooltip",
     "panelEvent": true,
@@ -229,6 +239,16 @@
       }
     ]
   },
+  "DOTAShowAbilityTooltipForAbilityEntityIndex": {
+    "description": "Show a tooltip for a specific ability or item entity.",
+    "panelEvent": true,
+    "args": [
+      {
+        "name": "abilityEntityIndex",
+        "type": "int32"
+      }
+    ]
+  },
   "DOTAShowAbilityTooltipForEntityIndex": {
     "description": "Show an ability tooltip. Level information comes from the entity specified by the entityIndex.",
     "panelEvent": true,
@@ -323,6 +343,34 @@
       }
     ]
   },
+  "DOTAShowAbilityTooltipWithAffix": {
+    "description": "Show an ability tooltip with an affix.",
+    "panelEvent": true,
+    "args": [
+      {
+        "name": "abilityName",
+        "type": "string"
+      },
+      {
+        "name": "arg2",
+        "type": "AbilityID_t"
+      },
+      {
+        "name": "arg3",
+        "type": "int32"
+      }
+    ]
+  },
+  "DOTAShowAbilityTooltipWithComponents": {
+    "description": "Show an item tooltip with its recipe components.",
+    "panelEvent": true,
+    "args": [
+      {
+        "name": "abilityName",
+        "type": "string"
+      }
+    ]
+  },
   "DOTAShowBuffTooltip": {
     "description": "Show a buff tooltip for the specified entityIndex + buff serial.",
     "panelEvent": true,
@@ -338,6 +386,86 @@
       {
         "name": "onEnemy",
         "type": "bool"
+      }
+    ]
+  },
+  "DOTAShowDarkCarnivalAugmentTooltip": {
+    "description": "Show a Dark Carnival augment tooltip. The eldritch affix is -1 unless the augment carries an eldritch debuff.",
+    "panelEvent": true,
+    "args": [
+      {
+        "name": "augmentAbilityId",
+        "type": "AbilityID_t"
+      },
+      {
+        "name": "level",
+        "type": "int32"
+      },
+      {
+        "name": "eldritchAffixAbilityId",
+        "type": "AbilityID_t"
+      }
+    ]
+  },
+  "DOTAShowDarkCarnivalSouvenirTooltip": {
+    "description": "Show a Dark Carnival souvenir tooltip for a player. A level of 0 uses that player's owned level, or the base level.",
+    "panelEvent": true,
+    "args": [
+      {
+        "name": "souvenirAbilityId",
+        "type": "AbilityID_t"
+      },
+      {
+        "name": "level",
+        "type": "int32"
+      },
+      {
+        "name": "playerId",
+        "type": "PlayerID_t"
+      }
+    ]
+  },
+  "DOTAShowDarkCarnivalStashAugmentTooltip": {
+    "description": "Show a Dark Carnival augment tooltip for an augment in the stash, with a click to socket title.",
+    "panelEvent": true,
+    "args": [
+      {
+        "name": "augmentAbilityId",
+        "type": "AbilityID_t"
+      },
+      {
+        "name": "level",
+        "type": "int32"
+      },
+      {
+        "name": "eldritchAffixAbilityId",
+        "type": "AbilityID_t"
+      }
+    ]
+  },
+  "DOTAShowDroppedDarkCarnivalAugmentTooltip": {
+    "description": "Show a Dark Carnival augment tooltip at a screen position for an augment on the ground.",
+    "panelEvent": true,
+    "args": [
+      {
+        "name": "x",
+        "type": "int32"
+      },
+      {
+        "name": "y",
+        "type": "int32"
+      },
+      {
+        "name": "augmentAbilityId",
+        "type": "AbilityID_t"
+      },
+      {
+        "name": "level",
+        "type": "int32"
+      },
+      {
+        "name": "eldritchAffixAbilityId",
+        "type": "AbilityID_t"
       }
     ]
   },

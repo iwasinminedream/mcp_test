@@ -59,6 +59,34 @@
         "shortName": "CUSTOM_GAME_1"
       },
       {
+        "name": "DOTA_PSEUDO_RANDOM_CUSTOM_GAME_10",
+        "shortName": "CUSTOM_GAME_10"
+      },
+      {
+        "name": "DOTA_PSEUDO_RANDOM_CUSTOM_GAME_11",
+        "shortName": "CUSTOM_GAME_11"
+      },
+      {
+        "name": "DOTA_PSEUDO_RANDOM_CUSTOM_GAME_12",
+        "shortName": "CUSTOM_GAME_12"
+      },
+      {
+        "name": "DOTA_PSEUDO_RANDOM_CUSTOM_GAME_13",
+        "shortName": "CUSTOM_GAME_13"
+      },
+      {
+        "name": "DOTA_PSEUDO_RANDOM_CUSTOM_GAME_14",
+        "shortName": "CUSTOM_GAME_14"
+      },
+      {
+        "name": "DOTA_PSEUDO_RANDOM_CUSTOM_GAME_15",
+        "shortName": "CUSTOM_GAME_15"
+      },
+      {
+        "name": "DOTA_PSEUDO_RANDOM_CUSTOM_GAME_16",
+        "shortName": "CUSTOM_GAME_16"
+      },
+      {
         "name": "DOTA_PSEUDO_RANDOM_CUSTOM_GAME_2",
         "shortName": "CUSTOM_GAME_2"
       },
@@ -4676,6 +4704,10 @@
       {
         "name": "ACT_RELOAD_SUCCEED",
         "shortName": "RELOAD_SUCCEED"
+      },
+      {
+        "name": "ACT_RESET",
+        "shortName": "RESET"
       },
       {
         "name": "ACT_RIDE_MANNED_GUN",

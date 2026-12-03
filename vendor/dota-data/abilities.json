@@ -8541,11 +8541,10 @@
     "AbilityUnitTargetType": "DOTA_UNIT_TARGET_HERO | DOTA_UNIT_TARGET_BASIC",
     "AbilityCastAnimation": "ACT_INVALID",
     "MaxLevel": 1,
-    "AssociatedLevelItemDef": 34475,
     "AbilityTextureName": "consumables/dark_carnival_balloon",
     "AbilityCastRange": 800,
     "AbilityCastPoint": 0.2,
-    "AbilityCharges": "5 10",
+    "AbilityCharges": 10,
     "AbilityChargeRestoreTime": 0,
     "AbilityCooldown": "60 60 40 40",
     "AbilityDamage": 0,
@@ -8579,21 +8578,19 @@
         "value": 0.6
       },
       "multi_spawn": {
-        "value": "0 0 0 0 1"
+        "value": 1
       },
-      "different_types": "0 0 1",
-      "additional_charges_after_max_level": 5
+      "different_types": "0 0 1"
     }
   },
   "seasonal_dark_carnival_firework": {
     "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_DIRECTIONAL | DOTA_ABILITY_BEHAVIOR_POINT | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
     "AbilityCastAnimation": "ACT_INVALID",
     "MaxLevel": 1,
-    "AssociatedLevelItemDef": 34476,
     "AbilityTextureName": "consumables/dark_carnival_fireworks",
     "AbilityCastRange": 1200,
     "AbilityCastPoint": 0,
-    "AbilityCharges": "5 10",
+    "AbilityCharges": 10,
     "AbilityChargeRestoreTime": 0,
     "AbilityCooldown": "60 60 40 40",
     "AbilityDamage": 0,
@@ -8608,8 +8605,7 @@
       "linger_duration": {
         "value": 5
       },
-      "explosion_type": "1 1 2 2 3",
-      "additional_charges_after_max_level": 5
+      "explosion_type": 3
     }
   },
   "seasonal_dark_carnival_pie": {
@@ -8618,11 +8614,10 @@
     "AbilityUnitTargetType": "DOTA_UNIT_TARGET_HERO",
     "AbilityCastAnimation": "ACT_INVALID",
     "MaxLevel": 1,
-    "AssociatedLevelItemDef": 34479,
     "AbilityTextureName": "consumables/dark_carnival_pie",
     "AbilityCastRange": 1200,
     "AbilityCastPoint": 0,
-    "AbilityCharges": "5 10",
+    "AbilityCharges": 10,
     "AbilityChargeRestoreTime": 0,
     "AbilityCooldown": "60 60 60 40",
     "AbilityDamage": 0,
@@ -8632,8 +8627,7 @@
         "value": 1100
       },
       "golden_pie": "0 0 0 0 1",
-      "bounce": "0 0 1",
-      "additional_charges_after_max_level": 5
+      "bounce": "0 0 1"
     }
   },
   "abaddon_death_coil": {
@@ -10416,7 +10410,7 @@
     }
   },
   "axe_one_man_army": {
-    "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN",
+    "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI",
     "SpellDispellableType": "SPELL_DISPELLABLE_NO",
     "MaxLevel": 1,
     "IsBreakable": 1,
@@ -14053,7 +14047,7 @@
     "AbilityCastRange": 1000,
     "AbilityCastPoint": 0.2,
     "AbilityCastAnimation": "ACT_DOTA_CAST_ABILITY_4",
-    "AbilityCooldown": "100.0 100.0 100.0",
+    "AbilityCooldown": "80 80 80",
     "AbilityManaCost": "125 250 375",
     "AbilityValues": {
       "duration": 30,
@@ -22111,7 +22105,7 @@
     }
   },
   "largo_encore": {
-    "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN",
+    "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_HIDDEN | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI",
     "MaxLevel": 1,
     "Innate": 1,
     "IsBreakable": 1,
@@ -39061,7 +39055,7 @@
     }
   },
   "ursa_maul": {
-    "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE",
+    "AbilityBehavior": "DOTA_ABILITY_BEHAVIOR_PASSIVE | DOTA_ABILITY_BEHAVIOR_NOT_LEARNABLE | DOTA_ABILITY_BEHAVIOR_FORCE_NO_INNATE_UI | DOTA_ABILITY_BEHAVIOR_HIDDEN",
     "MaxLevel": 1,
     "Innate": 1,
     "IsBreakable": 1,

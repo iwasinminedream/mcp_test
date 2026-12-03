@@ -24096,6 +24096,10 @@
           {
             "name": "_arg_3",
             "type": "number"
+          },
+          {
+            "name": "_arg_4",
+            "type": "number"
           }
         ],
         "returns": "void"

@@ -3505,152 +3505,312 @@
         "value": 77
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_PERSONA_SELECTOR",
+        "name": "DOTA_LOADOUT_TYPE_WEAPON_PERSONA_2",
         "value": 78
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_COURIER",
+        "name": "DOTA_LOADOUT_TYPE_OFFHAND_WEAPON_PERSONA_2",
         "value": 79
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_ANNOUNCER",
+        "name": "DOTA_LOADOUT_TYPE_WEAPON2_PERSONA_2",
         "value": 80
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_MEGA_KILLS",
+        "name": "DOTA_LOADOUT_TYPE_OFFHAND_WEAPON2_PERSONA_2",
         "value": 81
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_MUSIC",
+        "name": "DOTA_LOADOUT_TYPE_HEAD_PERSONA_2",
         "value": 82
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_WARD",
+        "name": "DOTA_LOADOUT_TYPE_SHOULDER_PERSONA_2",
         "value": 83
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_HUD_SKIN",
+        "name": "DOTA_LOADOUT_TYPE_ARMS_PERSONA_2",
         "value": 84
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_LOADING_SCREEN",
+        "name": "DOTA_LOADOUT_TYPE_ARMOR_PERSONA_2",
         "value": 85
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_WEATHER",
+        "name": "DOTA_LOADOUT_TYPE_BELT_PERSONA_2",
         "value": 86
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_HEROIC_STATUE",
+        "name": "DOTA_LOADOUT_TYPE_NECK_PERSONA_2",
         "value": 87
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_MULTIKILL_BANNER",
+        "name": "DOTA_LOADOUT_TYPE_BACK_PERSONA_2",
         "value": 88
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_CURSOR_PACK",
+        "name": "DOTA_LOADOUT_TYPE_LEGS_PERSONA_2",
         "value": 89
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_TELEPORT_EFFECT",
+        "name": "DOTA_LOADOUT_TYPE_GLOVES_PERSONA_2",
         "value": 90
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_BLINK_EFFECT",
+        "name": "DOTA_LOADOUT_TYPE_TAIL_PERSONA_2",
         "value": 91
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_EMBLEM",
+        "name": "DOTA_LOADOUT_TYPE_MISC_PERSONA_2",
         "value": 92
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_TERRAIN",
+        "name": "DOTA_LOADOUT_TYPE_BODY_HEAD_PERSONA_2",
         "value": 93
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_RADIANT_CREEPS",
+        "name": "DOTA_LOADOUT_TYPE_MOUNT_PERSONA_2",
         "value": 94
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_DIRE_CREEPS",
+        "name": "DOTA_LOADOUT_TYPE_SUMMON_PERSONA_2",
         "value": 95
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_RADIANT_TOWER",
+        "name": "DOTA_LOADOUT_TYPE_SHAPESHIFT_PERSONA_2",
         "value": 96
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_DIRE_TOWER",
+        "name": "DOTA_LOADOUT_TYPE_TAUNT_PERSONA_2",
         "value": 97
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_VERSUS_SCREEN",
+        "name": "DOTA_LOADOUT_TYPE_HERO_EFFIGY_PERSONA_2",
         "value": 98
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_STREAK_EFFECT",
+        "name": "DOTA_LOADOUT_TYPE_AMBIENT_EFFECTS_PERSONA_2",
         "value": 99
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_KILL_EFFECT",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_ATTACK_PERSONA_2",
         "value": 100
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_DEATH_EFFECT",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY1_PERSONA_2",
         "value": 101
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_HEAD_EFFECT",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY2_PERSONA_2",
         "value": 102
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_MAP_EFFECT",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY3_PERSONA_2",
         "value": 103
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_COURIER_EFFECT",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY4_PERSONA_2",
         "value": 104
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_RADIANT_SIEGE_CREEPS",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_ULTIMATE_PERSONA_2",
         "value": 105
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_DIRE_SIEGE_CREEPS",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_1_PERSONA_2",
         "value": 106
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_ROSHAN",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_2_PERSONA_2",
         "value": 107
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_TORMENTOR",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_3_PERSONA_2",
         "value": 108
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_ANCIENT",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_4_PERSONA_2",
         "value": 109
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_PET_EFFIGY",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_5_PERSONA_2",
         "value": 110
       },
       {
-        "name": "DOTA_PLAYER_LOADOUT_START",
-        "value": 79
-      },
-      {
-        "name": "DOTA_PLAYER_LOADOUT_END",
-        "value": 110
-      },
-      {
-        "name": "DOTA_LOADOUT_TYPE_NONE",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_6_PERSONA_2",
         "value": 111
       },
       {
-        "name": "DOTA_LOADOUT_TYPE_COUNT",
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_7_PERSONA_2",
         "value": 112
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_8_PERSONA_2",
+        "value": 113
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_ABILITY_EFFECTS_9_PERSONA_2",
+        "value": 114
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_VOICE_PERSONA_2",
+        "value": 115
+      },
+      {
+        "name": "DOTA_LOADOUT_PERSONA_2_START",
+        "value": 78
+      },
+      {
+        "name": "DOTA_LOADOUT_PERSONA_2_END",
+        "value": 115
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_PERSONA_SELECTOR",
+        "value": 116
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_COURIER",
+        "value": 117
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_ANNOUNCER",
+        "value": 118
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_MEGA_KILLS",
+        "value": 119
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_MUSIC",
+        "value": 120
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_WARD",
+        "value": 121
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_HUD_SKIN",
+        "value": 122
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_LOADING_SCREEN",
+        "value": 123
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_WEATHER",
+        "value": 124
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_HEROIC_STATUE",
+        "value": 125
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_MULTIKILL_BANNER",
+        "value": 126
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_CURSOR_PACK",
+        "value": 127
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_TELEPORT_EFFECT",
+        "value": 128
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_BLINK_EFFECT",
+        "value": 129
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_EMBLEM",
+        "value": 130
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_TERRAIN",
+        "value": 131
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_RADIANT_CREEPS",
+        "value": 132
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_DIRE_CREEPS",
+        "value": 133
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_RADIANT_TOWER",
+        "value": 134
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_DIRE_TOWER",
+        "value": 135
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_VERSUS_SCREEN",
+        "value": 136
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_STREAK_EFFECT",
+        "value": 137
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_KILL_EFFECT",
+        "value": 138
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_DEATH_EFFECT",
+        "value": 139
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_HEAD_EFFECT",
+        "value": 140
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_MAP_EFFECT",
+        "value": 141
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_COURIER_EFFECT",
+        "value": 142
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_RADIANT_SIEGE_CREEPS",
+        "value": 143
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_DIRE_SIEGE_CREEPS",
+        "value": 144
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_ROSHAN",
+        "value": 145
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_TORMENTOR",
+        "value": 146
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_ANCIENT",
+        "value": 147
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_PET_EFFIGY",
+        "value": 148
+      },
+      {
+        "name": "DOTA_PLAYER_LOADOUT_START",
+        "value": 117
+      },
+      {
+        "name": "DOTA_PLAYER_LOADOUT_END",
+        "value": 148
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_NONE",
+        "value": 149
+      },
+      {
+        "name": "DOTA_LOADOUT_TYPE_COUNT",
+        "value": 150
       }
     ]
   },
@@ -5738,8 +5898,18 @@
         "value": 416
       },
       {
-        "name": "MODIFIER_FUNCTION_LAST",
+        "name": "MODIFIER_PROPERTY_CANNOT_BE_MISSED",
+        "description": "Method Name: `GetModifierCannotBeMissed`",
         "value": 417
+      },
+      {
+        "name": "MODIFIER_PROPERTY_MAX_HEALTH_CAP",
+        "description": "Method Name: `GetModifierMaxHealthCap`",
+        "value": 418
+      },
+      {
+        "name": "MODIFIER_FUNCTION_LAST",
+        "value": 419
       },
       {
         "name": "MODIFIER_FUNCTION_INVALID",
@@ -6439,8 +6609,12 @@
         "value": 35
       },
       {
-        "name": "DOTA_DEFAULT_UI_ELEMENT_COUNT",
+        "name": "DOTA_DEFAULT_UI_TALENTS",
         "value": 36
+      },
+      {
+        "name": "DOTA_DEFAULT_UI_ELEMENT_COUNT",
+        "value": 37
       }
     ]
   },

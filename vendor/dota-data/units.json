@@ -14505,7 +14505,8 @@
       "7": {
         "SlotIndex": 7,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "8": {
         "SlotIndex": 8,
@@ -14544,7 +14545,29 @@
         "TextureHeight": 256,
         "MaxPolygonsLOD0": 2500,
         "MaxPolygonsLOD1": 1000,
-        "DisplayInLoadout": 0
+        "CanEquipFromSlotType": {
+          "0": {
+            "SlotTypeName": "weapon",
+            "ItemDefExclusions": "4004, 12964"
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "14": {
+        "SlotIndex": 14,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head_Accessory",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 3000,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "1": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
       },
       "17": {
         "SlotIndex": 17,
@@ -15073,7 +15096,8 @@
       "8": {
         "SlotIndex": 8,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "9": {
         "SlotIndex": 9,
@@ -15806,7 +15830,8 @@
       "8": {
         "SlotIndex": 8,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "9": {
         "SlotIndex": 9,
@@ -17245,6 +17270,22 @@
         "SlotName": "hero_effigy",
         "SlotText": "#LoadoutSlot_HeroEffigy"
       },
+      "10": {
+        "SlotIndex": 10,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head_Accessory",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 3000,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "0": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
       "13": {
         "SlotIndex": 13,
         "SlotName": "arms_persona_1",
@@ -17253,7 +17294,13 @@
         "TextureHeight": 512,
         "MaxPolygonsLOD0": 2500,
         "MaxPolygonsLOD1": 1250,
-        "DisplayInLoadout": 0
+        "CanEquipFromSlotType": {
+          "3": {
+            "SlotTypeName": "arms",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
       },
       "15": {
         "SlotIndex": 15,
@@ -17966,7 +18013,8 @@
       "16": {
         "SlotIndex": 16,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "17": {
         "SlotIndex": 17,
@@ -18945,6 +18993,15 @@
         "particles/units/heroes/hero_sven/sven_loadout.vpcf": "loadout"
       }
     },
+    "Persona": {
+      "1": {
+        "name": "npc_dota_hero_sven_carnival",
+        "token": "#npc_dota_hero_sven_carnival",
+        "token_english": "#npc_dota_hero_sven_carnival__en",
+        "cosmetic_group_name": "#npc_dota_hero_sven_carnival_cosmetic_group_name",
+        "Model": "models/items/sven/dark_carnival_sven/dark_carnival_sven.vmdl"
+      }
+    },
     "ItemSlots": {
       "0": {
         "SlotIndex": 0,
@@ -19036,6 +19093,124 @@
         "SlotIndex": 11,
         "SlotName": "hero_effigy",
         "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "13": {
+        "SlotIndex": 13,
+        "SlotName": "weapon_persona_1",
+        "SlotText": "#LoadoutSlot_Weapon",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1000,
+        "CanEquipFromSlotType": {
+          "0": {
+            "SlotTypeName": "weapon",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "14": {
+        "SlotIndex": 14,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "1": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "15": {
+        "SlotIndex": 15,
+        "SlotName": "belt_persona_1",
+        "SlotText": "#LoadoutSlot_Belt",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1000,
+        "CanEquipFromSlotType": {
+          "2": {
+            "SlotTypeName": "belt",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "16": {
+        "SlotIndex": 16,
+        "SlotName": "arms_persona_1",
+        "SlotText": "#LoadoutSlot_Arms",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 1500,
+        "MaxPolygonsLOD1": 600,
+        "CanEquipFromSlotType": {
+          "3": {
+            "SlotTypeName": "arms",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "17": {
+        "SlotIndex": 17,
+        "SlotName": "shoulder_persona_1",
+        "SlotText": "#LoadoutSlot_Shoulder",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 4000,
+        "MaxPolygonsLOD1": 1600,
+        "CanEquipFromSlotType": {
+          "4": {
+            "SlotTypeName": "shoulder",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "18": {
+        "SlotIndex": 18,
+        "SlotName": "back_persona_1",
+        "SlotText": "#LoadoutSlot_Back",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 4000,
+        "MaxPolygonsLOD1": 1600,
+        "CanEquipFromSlotType": {
+          "6": {
+            "SlotTypeName": "back",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "19": {
+        "SlotIndex": 19,
+        "SlotName": "taunt_persona_1",
+        "SlotText": "#LoadoutSlot_Taunt",
+        "CanEquipFromSlotType": {
+          "5": {
+            "SlotTypeName": "taunt",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "20": {
+        "SlotIndex": 20,
+        "SlotName": "hero_effigy_persona_1",
+        "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "21": {
+        "SlotIndex": 21,
+        "SlotName": "persona_selector",
+        "SlotText": "#LoadoutSlot_Persona_Selector"
       }
     },
     "particle_folder": "particles/units/heroes/hero_sven",
@@ -20829,6 +21004,15 @@
     "MovementTurnRate": 0.7,
     "MovementSpeed": 290,
     "BoundsHullName": "DOTA_HULL_SIZE_HERO",
+    "Persona": {
+      "1": {
+        "name": "npc_dota_hero_lich_carnival",
+        "token": "#npc_dota_hero_lich_carnival",
+        "token_english": "#npc_dota_hero_lich_carnival",
+        "cosmetic_group_name": "#npc_dota_hero_lich_carnival_cosmetic_group_name",
+        "Model": "models/items/lich/dark_carnival_lich/dark_carnival_lich.vmdl"
+      }
+    },
     "ItemSlots": {
       "0": {
         "SlotIndex": 0,
@@ -20908,6 +21092,146 @@
         "SlotIndex": 10,
         "SlotName": "hero_effigy",
         "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "11": {
+        "SlotIndex": 11,
+        "SlotName": "neck_persona_1",
+        "SlotText": "#LoadoutSlot_Neck",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 4000,
+        "MaxPolygonsLOD1": 1600,
+        "CanEquipFromSlotType": {
+          "0": {
+            "SlotTypeName": "neck",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "12": {
+        "SlotIndex": 12,
+        "SlotName": "arms_persona_1",
+        "SlotText": "#LoadoutSlot_Arms_Pudge_Persona",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1250,
+        "CanEquipFromSlotType": {
+          "1": {
+            "SlotTypeName": "arms",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "13": {
+        "SlotIndex": 13,
+        "SlotName": "belt_persona_1",
+        "SlotText": "#LoadoutSlot_Belt",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 1500,
+        "MaxPolygonsLOD1": 600,
+        "CanEquipFromSlotType": {
+          "2": {
+            "SlotTypeName": "belt",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "14": {
+        "SlotIndex": 14,
+        "SlotName": "back_persona_1",
+        "SlotText": "#LoadoutSlot_Back",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 4000,
+        "MaxPolygonsLOD1": 1600,
+        "CanEquipFromSlotType": {
+          "3": {
+            "SlotTypeName": "back",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "15": {
+        "SlotIndex": 15,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head_Phantom_Assassin_Persona",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "4": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "16": {
+        "SlotIndex": 16,
+        "SlotName": "misc_persona_1",
+        "SlotText": "#LoadoutSlot_Misc_Persona_1",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 1000,
+        "MaxPolygonsLOD1": 500,
+        "DisplayInLoadout": 0
+      },
+      "17": {
+        "SlotIndex": 17,
+        "SlotName": "taunt_persona_1",
+        "SlotText": "#LoadoutSlot_Taunt",
+        "CanEquipFromSlotType": {
+          "5": {
+            "SlotTypeName": "taunt",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "18": {
+        "SlotIndex": 18,
+        "SlotName": "hero_effigy_persona_1",
+        "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "19": {
+        "SlotIndex": 19,
+        "SlotName": "weapon_persona_1",
+        "SlotText": "#LoadoutSlot_Weapon_Phantom_Assassin_Persona",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1200,
+        "DisplayInLoadout": 0
+      },
+      "20": {
+        "SlotIndex": 20,
+        "SlotName": "ability_effects_1",
+        "SlotText": "lich_frost_nova",
+        "DisplayInLoadout": 0
+      },
+      "21": {
+        "SlotIndex": 21,
+        "SlotName": "ability_effects_3",
+        "SlotText": "lich_sinister_gaze",
+        "DisplayInLoadout": 0
+      },
+      "22": {
+        "SlotIndex": 22,
+        "SlotName": "ability_effects_4",
+        "SlotText": "lich_chain_frost",
+        "DisplayInLoadout": 0
+      },
+      "23": {
+        "SlotIndex": 23,
+        "SlotName": "persona_selector",
+        "SlotText": "#LoadoutSlot_Persona_Selector"
       }
     },
     "VoiceFile": "soundevents/voscripts/game_sounds_vo_lich.vsndevts",
@@ -21694,7 +22018,8 @@
       "7": {
         "SlotIndex": 7,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "8": {
         "SlotIndex": 8,
@@ -21855,6 +22180,15 @@
         "particles/units/heroes/hero_tidehunter/tide_loadout.vpcf": "loadout"
       }
     },
+    "Persona": {
+      "1": {
+        "name": "npc_dota_hero_tidehunter_carnival",
+        "token": "#npc_dota_hero_tidehunter_carnival",
+        "token_english": "#npc_dota_hero_tidehunter_carnival__en",
+        "cosmetic_group_name": "#npc_dota_hero_tidehunter_carnival_cosmetic_group_name",
+        "Model": "models/items/tidehunter/tidehunter_carnival/tidehunter_carnival_head.vmdl"
+      }
+    },
     "ItemSlots": {
       "0": {
         "SlotIndex": 0,
@@ -21918,7 +22252,8 @@
       "7": {
         "SlotIndex": 7,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "8": {
         "SlotIndex": 8,
@@ -21941,6 +22276,124 @@
         "SlotIndex": 11,
         "SlotName": "hero_effigy",
         "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "12": {
+        "SlotIndex": 12,
+        "SlotName": "weapon_persona_1",
+        "SlotText": "#LoadoutSlot_Weapon",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1000,
+        "CanEquipFromSlotType": {
+          "0": {
+            "SlotTypeName": "weapon",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "13": {
+        "SlotIndex": 13,
+        "SlotName": "offhand_weapon_persona_1",
+        "SlotText": "#LoadoutSlot_OffHand_Weapon",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1000,
+        "CanEquipFromSlotType": {
+          "1": {
+            "SlotTypeName": "offhand_weapon",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "14": {
+        "SlotIndex": 14,
+        "SlotName": "belt_persona_1",
+        "SlotText": "#LoadoutSlot_Belt",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 1500,
+        "MaxPolygonsLOD1": 600,
+        "CanEquipFromSlotType": {
+          "2": {
+            "SlotTypeName": "belt",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "15": {
+        "SlotIndex": 15,
+        "SlotName": "arms_persona_1",
+        "SlotText": "#LoadoutSlot_Arms",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 1500,
+        "MaxPolygonsLOD1": 600,
+        "CanEquipFromSlotType": {
+          "3": {
+            "SlotTypeName": "arms",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "16": {
+        "SlotIndex": 16,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head_Accessory",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 3000,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "4": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "17": {
+        "SlotIndex": 17,
+        "SlotName": "back_persona_1",
+        "SlotText": "#LoadoutSlot_Back",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 3000,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "5": {
+            "SlotTypeName": "back",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "18": {
+        "SlotIndex": 18,
+        "SlotName": "taunt_persona_1",
+        "SlotText": "#LoadoutSlot_Taunt",
+        "CanEquipFromSlotType": {
+          "6": {
+            "SlotTypeName": "taunt",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "19": {
+        "SlotIndex": 19,
+        "SlotName": "hero_effigy_persona_1",
+        "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "20": {
+        "SlotIndex": 20,
+        "SlotName": "persona_selector",
+        "SlotText": "#LoadoutSlot_Persona_Selector"
       }
     },
     "Bot": {
@@ -25228,7 +25681,8 @@
       "9": {
         "SlotIndex": 9,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "10": {
         "SlotIndex": 10,
@@ -25771,6 +26225,15 @@
     "StatusManaRegen": 0.75,
     "MovementSpeed": 325,
     "BoundsHullName": "DOTA_HULL_SIZE_HERO",
+    "Persona": {
+      "1": {
+        "name": "npc_dota_hero_pugna_carnival",
+        "token": "#npc_dota_hero_pugna_carnival",
+        "token_english": "#npc_dota_hero_pugna_carnival_en",
+        "cosmetic_group_name": "#npc_dota_hero_pugna_carnival_cosmetic_group_name",
+        "Model": "models/items/pugna/pugna_carnival/pugna_carnival_base.vmdl"
+      }
+    },
     "ItemSlots": {
       "0": {
         "SlotIndex": 0,
@@ -25864,8 +26327,127 @@
       },
       "11": {
         "SlotIndex": 11,
-        "SlotName": "hero_effigy",
+        "SlotName": "weapon_persona_1",
+        "SlotText": "#LoadoutSlot_Weapon",
+        "CanEquipFromSlotType": {
+          "0": {
+            "SlotTypeName": "weapon",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "12": {
+        "SlotIndex": 12,
+        "SlotName": "back_persona_1",
+        "SlotText": "#LoadoutSlot_Back",
+        "CanEquipFromSlotType": {
+          "1": {
+            "SlotTypeName": "back",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "13": {
+        "SlotIndex": 13,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head_Accessory",
+        "CanEquipFromSlotType": {
+          "2": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "14": {
+        "SlotIndex": 14,
+        "SlotName": "belt_persona_1",
+        "SlotText": "#LoadoutSlot_Belt",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1000,
+        "CanEquipFromSlotType": {
+          "3": {
+            "SlotTypeName": "belt",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "15": {
+        "SlotIndex": 15,
+        "SlotName": "arms_persona_1",
+        "SlotText": "#LoadoutSlot_Arms",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 1500,
+        "MaxPolygonsLOD1": 600,
+        "CanEquipFromSlotType": {
+          "3": {
+            "SlotTypeName": "arms",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "16": {
+        "SlotIndex": 16,
+        "SlotName": "shoulder_persona_1",
+        "SlotText": "#LoadoutSlot_Shoulder",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 4000,
+        "MaxPolygonsLOD1": 1600,
+        "CanEquipFromSlotType": {
+          "5": {
+            "SlotTypeName": "shoulder",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "17": {
+        "SlotIndex": 17,
+        "SlotName": "ability3_persona_1",
+        "SlotText": "#LoadoutSlot_Pugna_NetherWard",
+        "CanEquipFromSlotType": {
+          "6": {
+            "SlotTypeName": "ability3",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "18": {
+        "SlotIndex": 18,
+        "SlotName": "misc_persona_1",
+        "SlotText": "#LoadoutSlot_Misc_Persona_1",
+        "DisplayInLoadout": 0
+      },
+      "19": {
+        "SlotIndex": 19,
+        "SlotName": "taunt_persona_1",
+        "SlotText": "#LoadoutSlot_Taunt",
+        "CanEquipFromSlotType": {
+          "7": {
+            "SlotTypeName": "taunt",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "20": {
+        "SlotIndex": 20,
+        "SlotName": "hero_effigy_persona_1",
         "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "21": {
+        "SlotIndex": 21,
+        "SlotName": "persona_selector",
+        "SlotText": "#LoadoutSlot_Persona_Selector"
       }
     },
     "particle_folder": "particles/units/heroes/hero_pugna",
@@ -26513,7 +27095,8 @@
       "6": {
         "SlotIndex": 6,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "7": {
         "SlotIndex": 7,
@@ -27098,7 +27681,8 @@
       "6": {
         "SlotIndex": 6,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "7": {
         "SlotIndex": 7,
@@ -27358,7 +27942,8 @@
       "6": {
         "SlotIndex": 6,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "7": {
         "SlotIndex": 7,
@@ -27958,6 +28543,19 @@
         "particles/units/heroes/hero_life_stealer/life_stealer_loadout.vpcf": "loadout"
       }
     },
+    "AttackSpeedActivityModifiers": {
+      "fast": 225,
+      "faster": 300
+    },
+    "Persona": {
+      "1": {
+        "name": "npc_dota_hero_life_stealer_carnival",
+        "token": "#npc_dota_hero_life_stealer_carnival",
+        "token_english": "#npc_dota_hero_life_stealer_carnival_en",
+        "cosmetic_group_name": "#npc_dota_hero_life_stealer_carnival_cosmetic_group_name",
+        "Model": "models/items/lifestealer/ls_carnival/ls_carnival_body.vmdl"
+      }
+    },
     "ItemSlots": {
       "0": {
         "SlotIndex": 0,
@@ -28015,7 +28613,8 @@
       "7": {
         "SlotIndex": 7,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "8": {
         "SlotIndex": 8,
@@ -28039,6 +28638,102 @@
         "SlotIndex": 11,
         "SlotName": "hero_effigy",
         "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "12": {
+        "SlotIndex": 12,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 3000,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "1": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "13": {
+        "SlotIndex": 13,
+        "SlotName": "back_persona_1",
+        "SlotText": "#LoadoutSlot_Back",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 4000,
+        "MaxPolygonsLOD1": 1600,
+        "CanEquipFromSlotType": {
+          "2": {
+            "SlotTypeName": "back",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "14": {
+        "SlotIndex": 14,
+        "SlotName": "arms_persona_1",
+        "SlotText": "#LoadoutSlot_Arms",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 1500,
+        "MaxPolygonsLOD1": 600,
+        "CanEquipFromSlotType": {
+          "3": {
+            "SlotTypeName": "arms",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "15": {
+        "SlotIndex": 15,
+        "SlotName": "belt_persona_1",
+        "SlotText": "#LoadoutSlot_Belt",
+        "TextureWidth": 256,
+        "TextureHeight": 256,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1000,
+        "CanEquipFromSlotType": {
+          "4": {
+            "SlotTypeName": "belt",
+            "ItemDefInclusions": 0
+          }
+        },
+        "DisplayInLoadout": 0
+      },
+      "16": {
+        "SlotIndex": 16,
+        "SlotName": "neck_persona_1",
+        "SlotText": "#LoadoutSlot_Neck",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 4000,
+        "MaxPolygonsLOD1": 1600,
+        "DisplayInLoadout": 0
+      },
+      "17": {
+        "SlotIndex": 17,
+        "SlotName": "taunt_persona_1",
+        "SlotText": "#LoadoutSlot_Taunt",
+        "CanEquipFromSlotType": {
+          "5": {
+            "SlotTypeName": "taunt",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "18": {
+        "SlotIndex": 18,
+        "SlotName": "hero_effigy_persona_1",
+        "SlotText": "#LoadoutSlot_HeroEffigy"
+      },
+      "19": {
+        "SlotIndex": 19,
+        "SlotName": "persona_selector",
+        "SlotText": "#LoadoutSlot_Persona_Selector"
       }
     },
     "Bot": {
@@ -28909,7 +29604,8 @@
       "6": {
         "SlotIndex": 6,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "7": {
         "SlotIndex": 7,
@@ -32268,7 +32964,8 @@
       "10": {
         "SlotIndex": 10,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "11": {
         "SlotIndex": 11,
@@ -34389,7 +35086,8 @@
       "7": {
         "SlotIndex": 7,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "8": {
         "SlotIndex": 8,
@@ -34584,7 +35282,8 @@
       "6": {
         "SlotIndex": 6,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "7": {
         "SlotIndex": 7,
@@ -35874,7 +36573,8 @@
       "7": {
         "SlotIndex": 7,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "8": {
         "SlotIndex": 8,
@@ -37253,7 +37953,8 @@
       "9": {
         "SlotIndex": 9,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "10": {
         "SlotIndex": 10,
@@ -37466,7 +38167,8 @@
       "6": {
         "SlotIndex": 6,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "7": {
         "SlotIndex": 7,
@@ -38504,7 +39206,8 @@
       "7": {
         "SlotIndex": 7,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "8": {
         "SlotIndex": 8,
@@ -39193,7 +39896,8 @@
       "8": {
         "SlotIndex": 8,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "9": {
         "SlotIndex": 9,
@@ -39234,7 +39938,29 @@
         "SlotIndex": 15,
         "SlotName": "weapon_persona_1",
         "SlotText": "#LoadoutSlot_Weapon",
-        "DisplayInLoadout": 0
+        "CanEquipFromSlotType": {
+          "0": {
+            "SlotTypeName": "weapon",
+            "ItemDefExclusions": 5810
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "16": {
+        "SlotIndex": 16,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 2500,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "1": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
       },
       "19": {
         "SlotIndex": 19,
@@ -40354,7 +41080,8 @@
       "13": {
         "SlotIndex": 13,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "14": {
         "SlotIndex": 14,
@@ -40364,7 +41091,29 @@
         "TextureHeight": 256,
         "MaxPolygonsLOD0": 2500,
         "MaxPolygonsLOD1": 1000,
-        "DisplayInLoadout": 0
+        "CanEquipFromSlotType": {
+          "0": {
+            "SlotTypeName": "weapon",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
+      },
+      "15": {
+        "SlotIndex": 15,
+        "SlotName": "head_persona_1",
+        "SlotText": "#LoadoutSlot_Head",
+        "TextureWidth": 512,
+        "TextureHeight": 512,
+        "MaxPolygonsLOD0": 3000,
+        "MaxPolygonsLOD1": 1200,
+        "CanEquipFromSlotType": {
+          "1": {
+            "SlotTypeName": "head",
+            "ItemDefExclusions": 0
+          }
+        },
+        "DisplayInLoadout": 1
       },
       "17": {
         "SlotIndex": 17,
@@ -42024,7 +42773,8 @@
       "8": {
         "SlotIndex": 8,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "9": {
         "SlotIndex": 9,
@@ -42419,7 +43169,8 @@
       "6": {
         "SlotIndex": 6,
         "SlotName": "costume",
-        "SlotText": "#LoadoutSlot_Costume"
+        "SlotText": "#LoadoutSlot_Costume",
+        "DisplayInLoadout": 0
       },
       "7": {
         "SlotIndex": 7,
@@ -42775,7 +43526,8 @@
         "TextureWidth": 256,
         "TextureHeight": 256,
         "MaxPolygonsLOD0": 3500,
-        "MaxPolygonsLOD1": 1400
+        "MaxPolygonsLOD1": 1400,
+        "DisplayInLoadout": 0
       },
       "2": {
         "SlotIndex": 2,

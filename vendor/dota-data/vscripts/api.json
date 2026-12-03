@@ -4499,6 +4499,36 @@
   },
   {
     "kind": "class",
+    "name": "CDOTA_Ability_DarkCarnival_Aghanim_Spear",
+    "extend": "CDOTABaseAbility",
+    "members": [
+      {
+        "kind": "function",
+        "name": "LaunchSpear",
+        "available": "server",
+        "description": "Launch Spear to a target position from a source position.",
+        "returns": [
+          "nil"
+        ],
+        "args": [
+          {
+            "name": "target",
+            "types": [
+              "unknown"
+            ]
+          },
+          {
+            "name": "start",
+            "types": [
+              "unknown"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "class",
     "name": "CDOTA_Ability_DataDriven",
     "extend": "CDOTABaseAbility",
     "members": [
@@ -13785,6 +13815,30 @@
   },
   {
     "kind": "class",
+    "name": "CDOTA_Item_DarkCarnival_XP_Pickup",
+    "extend": "CDOTA_Item",
+    "members": [
+      {
+        "kind": "function",
+        "name": "SetLifeTime",
+        "available": "server",
+        "description": "Set the life time of this item.",
+        "returns": [
+          "nil"
+        ],
+        "args": [
+          {
+            "name": "time",
+            "types": [
+              "float"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "kind": "class",
     "name": "CDOTA_Item_DataDriven",
     "extend": "CDOTA_Item",
     "members": [
@@ -16388,6 +16442,17 @@
       },
       {
         "kind": "function",
+        "name": "GetModifierCannotBeMissed",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ],
+        "broken": true
+      },
+      {
+        "kind": "function",
         "name": "GetModifierCastRangeBonus",
         "available": "both",
         "abstract": true,
@@ -17532,6 +17597,17 @@
         "returns": [
           "float"
         ]
+      },
+      {
+        "kind": "function",
+        "name": "GetModifierMaxHealthCap",
+        "available": "both",
+        "abstract": true,
+        "args": [],
+        "returns": [
+          "nil"
+        ],
+        "broken": true
       },
       {
         "kind": "function",
@@ -22105,6 +22181,23 @@
         "available": "server",
         "returns": [
           "int"
+        ],
+        "args": [
+          {
+            "name": "playerId",
+            "types": [
+              "PlayerID"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "GetEventGameUpgrades",
+        "available": "server",
+        "description": "(nPlayerID).",
+        "returns": [
+          "handle"
         ],
         "args": [
           {
@@ -27020,6 +27113,16 @@
       },
       {
         "kind": "function",
+        "name": "IsMinimapFogOfWarDisabled",
+        "available": "server",
+        "description": "Get if fog of war is hidden on the minimap.",
+        "returns": [
+          "bool"
+        ],
+        "args": []
+      },
+      {
+        "kind": "function",
         "name": "ListenForQueryFailed",
         "available": "server",
         "description": "Set function and context for real time combat analyzer query failed.",
@@ -28423,6 +28526,23 @@
             "name": "maxSpeed",
             "types": [
               "int"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "function",
+        "name": "SetMinimapFogOfWarDisabled",
+        "available": "server",
+        "description": "Set if fog of war is hidden on the minimap.",
+        "returns": [
+          "nil"
+        ],
+        "args": [
+          {
+            "name": "disable",
+            "types": [
+              "bool"
             ]
           }
         ]
