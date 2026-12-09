@@ -9386,10 +9386,6 @@
       {
         "name": "ACT_DOTA_LOADOUT_STATUE",
         "value": 1806
-      },
-      {
-        "name": "ACT_DOTA_CAST5_STATUE",
-        "value": 1809
       }
     ]
   },
