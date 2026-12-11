@@ -3666,10 +3666,6 @@
         "shortName": "MP_GESTURE_VC_NODYES_ITEM1"
       },
       {
-        "name": "ACT_MP_GESTURE_VC_NODYES_ITEM2",
-        "shortName": "MP_GESTURE_VC_NODYES_ITEM2"
-      },
-      {
         "name": "ACT_MP_GESTURE_VC_NODYES_MELEE",
         "shortName": "MP_GESTURE_VC_NODYES_MELEE"
       },
@@ -5664,6 +5660,10 @@
       {
         "name": "ACT_VR_PISTOL_CLIP_IN_CHAMBERED",
         "shortName": "VR_PISTOL_CLIP_IN_CHAMBERED"
+      },
+      {
+        "name": "ACT_VR_PISTOL_CLIP_IN_SLIDE_BACK",
+        "shortName": "VR_PISTOL_CLIP_IN_SLIDE_BACK"
       },
       {
         "name": "ACT_VR_PISTOL_CLIP_OUT_CHAMBERED",
