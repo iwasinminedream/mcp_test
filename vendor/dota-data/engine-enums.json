@@ -2674,6 +2674,10 @@
         "shortName": "GRABBITYGLOVES_PULL"
       },
       {
+        "name": "ACT_GRABBITYGLOVES_RELEASE",
+        "shortName": "GRABBITYGLOVES_RELEASE"
+      },
+      {
         "name": "ACT_HEADCRAB_SMOKE_BOMB",
         "shortName": "HEADCRAB_SMOKE_BOMB"
       },
@@ -5660,10 +5664,6 @@
       {
         "name": "ACT_VR_PISTOL_CLIP_IN_CHAMBERED",
         "shortName": "VR_PISTOL_CLIP_IN_CHAMBERED"
-      },
-      {
-        "name": "ACT_VR_PISTOL_CLIP_IN_SLIDE_BACK",
-        "shortName": "VR_PISTOL_CLIP_IN_SLIDE_BACK"
       },
       {
         "name": "ACT_VR_PISTOL_CLIP_OUT_CHAMBERED",
