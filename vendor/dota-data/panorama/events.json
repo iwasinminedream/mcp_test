@@ -225,7 +225,7 @@
       },
       {
         "name": "parentId",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       }
     ]
   },
@@ -273,7 +273,7 @@
       },
       {
         "name": "facetName",
-        "type": "CUtlStringToken"
+        "type": "15CUtlStringToken"
       },
       {
         "name": "showVideo",
@@ -295,7 +295,7 @@
       },
       {
         "name": "arg3",
-        "type": "HeroID_t"
+        "type": "8HeroID_t"
       },
       {
         "name": "arg4",
@@ -313,11 +313,11 @@
       },
       {
         "name": "heroid",
-        "type": "HeroID_t"
+        "type": "8HeroID_t"
       },
       {
         "name": "heroVariant",
-        "type": "HeroFacetID_t"
+        "type": "13HeroFacetID_t"
       },
       {
         "name": "arg4",
@@ -353,7 +353,7 @@
       },
       {
         "name": "arg2",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       },
       {
         "name": "arg3",
@@ -395,7 +395,7 @@
     "args": [
       {
         "name": "augmentAbilityId",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       },
       {
         "name": "level",
@@ -403,7 +403,7 @@
       },
       {
         "name": "eldritchAffixAbilityId",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       }
     ]
   },
@@ -413,7 +413,7 @@
     "args": [
       {
         "name": "souvenirAbilityId",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       },
       {
         "name": "level",
@@ -421,7 +421,7 @@
       },
       {
         "name": "playerId",
-        "type": "PlayerID_t"
+        "type": "10PlayerID_t"
       }
     ]
   },
@@ -431,7 +431,7 @@
     "args": [
       {
         "name": "augmentAbilityId",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       },
       {
         "name": "level",
@@ -439,7 +439,7 @@
       },
       {
         "name": "eldritchAffixAbilityId",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       }
     ]
   },
@@ -457,7 +457,7 @@
       },
       {
         "name": "augmentAbilityId",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       },
       {
         "name": "level",
@@ -465,7 +465,7 @@
       },
       {
         "name": "eldritchAffixAbilityId",
-        "type": "AbilityID_t"
+        "type": "11AbilityID_t"
       }
     ]
   },
@@ -475,15 +475,15 @@
     "args": [
       {
         "name": "itemDef",
-        "type": "item_definition_index_t"
+        "type": "23item_definition_index_t"
       },
       {
         "name": "styleIndex",
-        "type": "style_index_t"
+        "type": "13style_index_t"
       },
       {
         "name": "heroId",
-        "type": "HeroID_t"
+        "type": "8HeroID_t"
       }
     ]
   },
@@ -493,7 +493,7 @@
     "args": [
       {
         "name": "facetKey",
-        "type": "HeroFacetKey_t"
+        "type": "14HeroFacetKey_t"
       }
     ]
   },
@@ -582,8 +582,8 @@
     "panelEvent": true,
     "args": [
       {
-        "name": "ti10EventGameTooltipInfoT",
-        "type": "struct"
+        "name": "x",
+        "type": "PK26TI10EventGameTooltipInfo_t"
       }
     ]
   },

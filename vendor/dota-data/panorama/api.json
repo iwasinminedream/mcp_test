@@ -20664,21 +20664,17 @@
         "name": "startTime",
         "args": [
           {
-            "name": "_arg_1",
-            "type": "number"
+            "name": "_arg_1"
           }
-        ],
-        "returns": "number"
+        ]
       },
       {
         "name": "endTime",
         "args": [
           {
-            "name": "_arg_1",
-            "type": "number"
+            "name": "_arg_1"
           }
-        ],
-        "returns": "number"
+        ]
       },
       {
         "name": "updateInterval",

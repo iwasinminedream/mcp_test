@@ -489,10 +489,6 @@
         "shortName": "COUNT"
       },
       {
-        "name": "DOTA_TEAM_CUSTOM",
-        "shortName": "CUSTOM"
-      },
-      {
         "name": "DOTA_TEAM_CUSTOM_1",
         "shortName": "CUSTOM_1"
       },
@@ -3664,6 +3660,10 @@
       {
         "name": "ACT_MP_GESTURE_VC_NODYES_ITEM1",
         "shortName": "MP_GESTURE_VC_NODYES_ITEM1"
+      },
+      {
+        "name": "ACT_MP_GESTURE_VC_NODYES_ITEM2",
+        "shortName": "MP_GESTURE_VC_NODYES_ITEM2"
       },
       {
         "name": "ACT_MP_GESTURE_VC_NODYES_MELEE",
