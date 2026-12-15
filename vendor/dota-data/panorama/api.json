@@ -6584,42 +6584,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetPanelEvent",
         "args": [
           {
@@ -7633,42 +7597,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -8721,42 +8649,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetPanelEvent",
         "args": [
           {
@@ -9770,42 +9662,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -10869,42 +10725,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetSelected",
         "args": [
           {
@@ -11943,42 +11763,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetPanelEvent",
         "args": [
           {
@@ -12992,42 +12776,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -14141,42 +13889,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "steamid",
         "args": [
           {
@@ -15225,42 +14937,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetPanelEvent",
         "args": [
           {
@@ -16274,42 +15950,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -17401,42 +17041,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetSelectedChild",
         "args": [
           {
@@ -18478,42 +18082,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -19567,42 +19135,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "GetContentsPanel",
         "args": []
       },
@@ -20620,42 +20152,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -21714,42 +21210,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -22852,42 +22312,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetItemByDefinition",
         "args": [
           {
@@ -23925,42 +23349,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -25123,42 +24511,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetImage",
         "args": [
           {
@@ -26256,42 +25608,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "heroid",
         "args": [
           {
@@ -27331,42 +26647,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -28451,42 +27731,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetImage",
         "args": [
           {
@@ -29551,42 +28795,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -30885,42 +30093,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "FireEntityInput",
         "args": [
           {
@@ -32162,42 +31334,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "steamid",
         "args": [
           {
@@ -33236,42 +32372,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "steamid",
         "args": [
           {
@@ -34305,42 +33405,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -35435,42 +34499,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "SetURL",
         "args": [
           {
@@ -36504,42 +35532,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -37606,42 +36598,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "value",
         "args": [
           {
@@ -38695,42 +37651,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -39804,42 +38724,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "lowervalue",
         "args": [
           {
@@ -40898,42 +39782,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "GetSelectedButton",
         "args": []
       },
@@ -41961,42 +40809,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -43083,42 +41895,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
@@ -44236,42 +43012,6 @@
         "returns": "void"
       },
       {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
-          }
-        ],
-        "returns": "void"
-      },
-      {
         "name": "text",
         "args": [
           {
@@ -45295,42 +44035,6 @@
           {
             "name": "_arg_1",
             "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerPNG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          }
-        ],
-        "returns": "void"
-      },
-      {
-        "name": "WriteCompositionLayerJPEG",
-        "args": [
-          {
-            "name": "_arg_1",
-            "type": "string"
-          },
-          {
-            "name": "_arg_2",
-            "type": "string"
-          },
-          {
-            "name": "_arg_3",
-            "type": "number"
-          },
-          {
-            "name": "_arg_4",
-            "type": "number"
           }
         ],
         "returns": "void"
